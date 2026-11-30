@@ -1,0 +1,10 @@
+{
+  "name": "Rayo - Digital Agency & Personal Portfolio HTML Template",
+  "short_name": "Rayo",
+  "icons": [
+    { "src": "../logo/favicon.png", "type": "image/png", "sizes": "1536x1024" }
+  ],
+  "theme_color": "#efefef",
+  "background_color": "#efefef",
+  "display": "standalone"
+}
