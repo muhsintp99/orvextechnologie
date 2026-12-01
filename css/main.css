@@ -1,6 +1,6 @@
 /*! ------------------------------------------------
- * Project Name: Rayo - Digital Agency & Personal Portfolio HTML Template
- * Project Description: Elevate your digital presence with Rayo - dynamic and stylish HTML template designed for creative agencies and personal brands. With modern layouts, smooth interactions and a polished aesthetic, Rayo template helps showcase projects, services and expertise with clarity and impact.
+ * Project Name: Orvex Technologies - Digital Agency & Personal Portfolio HTML Template
+ * Project Description: Elevate your digital presence with Orvex Technologies - dynamic and stylish HTML template designed for creative agencies and personal brands. With modern layouts, smooth interactions and a polished aesthetic, Orvex Technologies template helps showcase projects, services and expertise with clarity and impact.
  * Tags: Orvex_technologies, resume, portfolio, personal page, cv, template, one page, responsive, html5, css3, creative, clean, agency, studio 
  * Version: 1.0.0
  * Last Update: August 2026
@@ -17462,6 +17462,33 @@ form textarea:required:valid {
 /* ------------------------------------------------*/
 /* Features - Services Cards #01 Start */
 /* ------------------------------------------------*/
+.orvex-growth-services {
+  padding: 3rem 0;
+}
+.orvex-growth-services__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.orvex-growth-services__item {
+  border: 1px solid rgba(127, 127, 127, 0.28);
+  border-radius: 1.2rem;
+  padding: 1.4rem;
+}
+.orvex-growth-services__item h2,
+.orvex-growth-services__item h3 {
+  margin-bottom: 0.6rem;
+  font-size: 1.5rem;
+}
+.orvex-growth-services__item p {
+  margin: 0;
+}
+@media only screen and (min-width: 768px) {
+  .orvex-growth-services__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 .mxd-services-cards {
   position: relative;
 }
